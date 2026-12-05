@@ -21,7 +21,7 @@ A foundational Express API powered by LangChain and Google Gemini that acts as a
    ```
 3. Create a `.env` file in the project root:
    ```env
-   GEMINI_API_KEY=your_google_gemini_api_key
+   GOOGLE_API_KEY=your_google_gemini_api_key
    ```
 
 ## How to Run
